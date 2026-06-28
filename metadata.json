@@ -1,0 +1,6 @@
+{
+  "name": "Task Reactor",
+  "description": "An offline-first, highly secured productivity workspace combining tasks, goals, habits, work attendance trackers, logs, and a unified calendar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
